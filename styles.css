@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+}
+h1, h2 {
+    font-weight: bold;
+}
+.navbar-brand {
+    font-size: 1.5rem;
+}
+.btn-warning {
+    background-color: #ff9800;
+    border: none;
+}
+.btn-dark {
+    background-color: #212121;
+    border: none;
+}
